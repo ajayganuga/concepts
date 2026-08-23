@@ -1,0 +1,42 @@
+-name: ajay
+email:ajay@example.com
+address: #list of addresses
+  -type: perminent
+    street: 123 Main St
+    city: Anytown
+    state: CA
+    zip: 12345
+  -type: current
+    street: 456 Elm St
+    city: Othertown
+    state: NY
+    zip: 67890
+
+-name: ajay
+email:ajay@example.com
+address: #list of addresses
+  -type: perminent
+    street: 123 Main St
+    city: Anytown
+    state: CA
+    zip: 12345
+  -type: current
+    street: 456 Elm St
+    city: Othertown
+    state: NY
+    zip: 67890
+
+-name: ajay
+email:ajay@example.com
+address: list of addresses
+  -type: perminent
+    street: 123 Main St
+    city: Anytown
+    state: CA
+    zip: 12345
+  -type: current
+    street: 456 Elm St
+    city: Othertown
+    state: NY
+    zip: 67890
+    
